@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.travis.skygraph.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ScreenMixin", "TooltipMixin", "ScrollMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

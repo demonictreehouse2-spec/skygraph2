@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "skygraph",
+  "version": "${version}",
+  "name": "SkyGraph",
+  "description": "Hold Ctrl over a SkyBlock item to see its price graph (Ctrl + scroll: 1D, 1W, 1M, 3M). Data: SkyCofl.",
+  "environment": "client",
+  "mixins": ["skygraph.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25" }
+}
